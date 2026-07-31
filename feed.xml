@@ -24,6 +24,40 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <atom:link href="https://ranchodracula.com/feed.xml" rel="self" type="application/rss+xml" />
 <generator>Rancho Dracula Site Builder</generator>
 <item>
+<title>Episode 268: &#34;Dime que te doy asco&#34; de Alison Rumfitt</title>
+<link>https://ranchodracula.com/episodes/268-dime-que-te-doy-asco-de-alison-rumfitt/</link>
+<description>Donde se cierra la temporada (y nos preparamos para un descanso veraniego) comentando la incómoda e interesantísima novela &#34;Dime que te doy asco&#34; de Alison Rumfitt.</description>
+<guid isPermaLink="false">episode-268</guid>
+<pubDate>Fri, 31 Jul 2026 00:00:00 +0000</pubDate>
+<itunes:duration>57:11</itunes:duration>
+<itunes:episode>268</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:summary>Donde se cierra la temporada (y nos preparamos para un descanso veraniego) comentando la incómoda e interesantísima novela &#34;Dime que te doy asco&#34; de Alison Rumfitt.</itunes:summary>
+<enclosure
+url="https://www.ivoox.com/268-dime-te-doy-asco-alison_mf_178207980_feed_1.mp3"
+length="54899774"
+type="audio/mpeg"
+/>
+<itunes:image href="https://ranchodracula.com/assets/ep_0268.jpg" />
+</item>
+<item>
+<title>Episode 267: &#34;En la boca del miedo&#34; de John Carpenter</title>
+<link>https://ranchodracula.com/episodes/267-en-la-boca-del-miedo-de-john-carpenter/</link>
+<description>Donde rematamos la temporada comentando &#34;En la boca del miedo&#34; de John Carpenter y nos vamos unas semanas de vacaciones, quién sabe si a otras realidades dominadas por la lógica de una historia de terror.</description>
+<guid isPermaLink="false">episode-267</guid>
+<pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
+<itunes:duration>01:00:27</itunes:duration>
+<itunes:episode>267</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:summary>Donde rematamos la temporada comentando &#34;En la boca del miedo&#34; de John Carpenter y nos vamos unas semanas de vacaciones, quién sabe si a otras realidades dominadas por la lógica de una historia de terror.</itunes:summary>
+<enclosure
+url="https://www.ivoox.com/267-en-boca-del-miedo-john_mf_177839425_feed_1.mp3"
+length="58039082"
+type="audio/mpeg"
+/>
+<itunes:image href="https://ranchodracula.com/assets/ep_0267.jpg" />
+</item>
+<item>
 <title>Episode 266: &#34;Tierras perdidas&#34; de Paul W.S. Anderson</title>
 <link>https://ranchodracula.com/episodes/266-tierras-perdidas-de-paul-w-s-anderson/</link>
 <description>Donde se comenta la última película de un autor muy querido en esta casa: Paul Anderson el Bueno.</description>
