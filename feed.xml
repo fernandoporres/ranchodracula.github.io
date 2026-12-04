@@ -24,6 +24,23 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <atom:link href="https://ranchodracula.com/feed.xml" rel="self" type="application/rss+xml" />
 <generator>Rancho Dracula Site Builder</generator>
 <item>
+<title>Episode 269: &#34;Proyecto Hail Mary&#34; de Andy Weir</title>
+<link>https://ranchodracula.com/episodes/269-proyecto-hail-mary-de-andy-weir/</link>
+<description>En el que volvemos después de unas merecidas vacaciones para hablar de alienígenas sin ojos que hablan con notas musicales, y de Ryan Gosling.</description>
+<guid isPermaLink="false">episode-269</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<itunes:duration>01:05:57</itunes:duration>
+<itunes:episode>269</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:summary>En el que volvemos después de unas merecidas vacaciones para hablar de alienígenas sin ojos que hablan con notas musicales, y de Ryan Gosling.</itunes:summary>
+<enclosure
+url="https://www.ivoox.com/269-proyecto-hail-mary-andy-weir_mf_184831442_feed_1.mp3"
+length="63319144"
+type="audio/mpeg"
+/>
+<itunes:image href="https://ranchodracula.com/assets/ep_0269.jpg" />
+</item>
+<item>
 <title>Episode 268: &#34;Dime que te doy asco&#34; de Alison Rumfitt</title>
 <link>https://ranchodracula.com/episodes/268-dime-que-te-doy-asco-de-alison-rumfitt/</link>
 <description>Donde se cierra la temporada (y nos preparamos para un descanso veraniego) comentando la incómoda e interesantísima novela &#34;Dime que te doy asco&#34; de Alison Rumfitt.</description>
