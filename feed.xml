@@ -24,6 +24,40 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <atom:link href="https://ranchodracula.com/feed.xml" rel="self" type="application/rss+xml" />
 <generator>Rancho Dracula Site Builder</generator>
 <item>
+<title>Episode 271: &#34;La máscara de la Muerte Roja&#34; de Roger Corman</title>
+<link>https://ranchodracula.com/episodes/271-la-mascara-de-la-muerte-roja-de-roger-corman/</link>
+<description>Donde se prosigue con el CICLO POE/CORMAN con esta cumbre del tecnicolor satanista.</description>
+<guid isPermaLink="false">episode-271</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<itunes:duration>56:48</itunes:duration>
+<itunes:episode>271</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:summary>Donde se prosigue con el CICLO POE/CORMAN con esta cumbre del tecnicolor satanista.</itunes:summary>
+<enclosure
+url="https://www.ivoox.com/271-la-mascara-muerte-roja-de_mf_185563433_feed_1.mp3"
+length="54539493"
+type="audio/mpeg"
+/>
+<itunes:image href="https://ranchodracula.com/assets/ep_0271.jpg" />
+</item>
+<item>
+<title>Episode 270: &#34;Mi padre y yo&#34; y la primera persona</title>
+<link>https://ranchodracula.com/episodes/270-mi-padre-y-yo-y-la-primera-persona/</link>
+<description>Donde se reflexiona de manera apresurada e improvisada acerca de las virtudes y defectos de la primera persona a la hora de narrar.</description>
+<guid isPermaLink="false">episode-270</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<itunes:duration>45:13</itunes:duration>
+<itunes:episode>270</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:summary>Donde se reflexiona de manera apresurada e improvisada acerca de las virtudes y defectos de la primera persona a la hora de narrar.</itunes:summary>
+<enclosure
+url="https://www.ivoox.com/270-mi-padre-yo-primera_mf_185205871_feed_1.mp3"
+length="43418392"
+type="audio/mpeg"
+/>
+<itunes:image href="https://ranchodracula.com/assets/ep_0270.jpg" />
+</item>
+<item>
 <title>Episode 269: &#34;Proyecto Hail Mary&#34; de Andy Weir</title>
 <link>https://ranchodracula.com/episodes/269-proyecto-hail-mary-de-andy-weir/</link>
 <description>En el que volvemos después de unas merecidas vacaciones para hablar de alienígenas sin ojos que hablan con notas musicales, y de Ryan Gosling.</description>
