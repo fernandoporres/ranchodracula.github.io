@@ -24,6 +24,23 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <atom:link href="https://ranchodracula.com/feed.xml" rel="self" type="application/rss+xml" />
 <generator>Rancho Dracula Site Builder</generator>
 <item>
+<title>Episode 272: Doomsday y Mortadelo, tal para cual</title>
+<link>https://ranchodracula.com/episodes/272-doomsday-y-mortadelo-tal-para-cual/</link>
+<description>Donde la irritación que nos ha generado &#39;Doomsday&#39; se convierte en irritación contra la cultura, en general.</description>
+<guid isPermaLink="false">episode-272</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<itunes:duration>32:42</itunes:duration>
+<itunes:episode>272</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:summary>Donde la irritación que nos ha generado &#39;Doomsday&#39; se convierte en irritación contra la cultura, en general.</itunes:summary>
+<enclosure
+url="https://www.ivoox.com/272-doomsday-mortadelo-tal-para-cual_mf_185855467_feed_1.mp3"
+length="15703936"
+type="audio/mpeg"
+/>
+<itunes:image href="https://ranchodracula.com/assets/ep_0272.jpg" />
+</item>
+<item>
 <title>Episode 271: &#34;La máscara de la Muerte Roja&#34; de Roger Corman</title>
 <link>https://ranchodracula.com/episodes/271-la-mascara-de-la-muerte-roja-de-roger-corman/</link>
 <description>Donde se prosigue con el CICLO POE/CORMAN con esta cumbre del tecnicolor satanista.</description>
@@ -119,8 +136,8 @@ type="audio/mpeg"
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:summary>Donde se comenta la última película de un autor muy querido en esta casa: Paul Anderson el Bueno.</itunes:summary>
 <enclosure
-url="https://www.ivoox.com/listen_mn_177573200_1.mp3"
-length="0"
+url="https://www.ivoox.com/266-tierras-perdidas-paul-w-s-anderson_mf_177573200_feed_1.mp3"
+length="61676982"
 type="audio/mpeg"
 />
 <itunes:image href="https://ranchodracula.com/assets/ep_266.jpg" />
